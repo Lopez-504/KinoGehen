@@ -1,12 +1,17 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+import {
+  BrowserRouter,
+  Routes,
+  Route
+} from "react-router-dom";
 
 import Navbar from "./components/Navbar";
+import ScrollToTop from "./components/ScrollToTop";
 
 import LandingPage from "./pages/LandingPage";
-import MoviesCatalogue from "./pages/MoviesCatalogue"
-import MoviePage from "./pages/MoviePage";
-import QuotesPage from "./pages/QuotesPage";
-import ScrollToTop from "./components/ScrollToTop";
+import MoviesCatalogue from "./pages/MoviesCatalogue";
+//import DetailPage from "./pages/DetailPage";
+//import QuotesPage from "./pages/QuotesPage";
 
 function App() {
   return (
@@ -18,39 +23,50 @@ function App() {
 
       <Routes>
 
-        {/* Landing */}
         <Route
           path="/KinoGehen"
           element={<LandingPage />}
         />
 
-        {/* Movies catalogue */}
+        {/* CATALOGUES */}
+
         <Route
           path="/movies"
-          element={<MoviesCatalogue type='movies' />}
+          element={<MoviesCatalogue type="movie" />}
         />
 
-        {/* Individual movie */}
-        <Route
-          path="/movies/:movieId"
-          element={<MoviePage />}
-        />
-
-        {/* Other sections */}
         <Route
           path="/directors"
-          element={<MoviesCatalogue type='directors' />}
+          element={<MoviesCatalogue type="director" />}
         />
 
         <Route
           path="/actors"
-          element={<MoviesCatalogue type='actors' />}    
+          element={<MoviesCatalogue type="actor" />}
+        />
+
+        {/* INDIVIDUAL PAGES */}
+        {/* 
+        <Route
+          path="/movies/:movieId"
+          element={<DetailPage type="movie" />}
+        />
+
+        <Route
+          path="/directors/:directorId"
+          element={<DetailPage type="director" />}
+        />
+
+        <Route
+          path="/actors/:actorId"
+          element={<DetailPage type="actor" />}
         />
 
         <Route
           path="/quotes"
           element={<QuotesPage />}
         />
+        */}
 
       </Routes>
 

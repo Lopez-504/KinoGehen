@@ -3,7 +3,9 @@ export const movies = [
     id: "empire-of-the-sun",
     title: "Empire of the Sun",
     year: "1987",
-    director: "Steven Spielberg",
+    directorId: "steven-spielberg", 
+    directorName: "Steven Spielberg",
+    directorImg: "/KinoGehen/images/stevenSpielberg-cover.jpg",
     cover: "/KinoGehen/images/empireOfTheSun-cover.jpg",
     theme: "/KinoGehen/audio/empire-of-the-sun.mp3",
     description:
@@ -79,6 +81,7 @@ export const movies = [
     title: "Taxi Driver",
     year: "1976",
     director: "Martin Scorsese",
+    directorId: "martin-scorsese",
     cover: "/KinoGehen/images/taxiDriver-cover.jpg",
     theme: "/KinoGehen/audio/taxi-driver.mp3",
     description:
@@ -155,6 +158,7 @@ export const movies = [
     title: "My Dinner with Andre",
     year: "1981",
     director: "Louis Malle", // script: Wallace Shawn, Andre Gregory
+    directorId: "louis-malle",
     cover: "/KinoGehen/images/myDinnerWithAndre-cover.jpg",
     theme: "/KinoGehen/audio/my-dinner-w-andre.mp3",
     description:
@@ -226,6 +230,7 @@ export const movies = [
     title: "Edward Scissorhands",
     year: "1990",
     director: "Tim Burton", 
+    directorId: "tim-burton",
     cover: "/KinoGehen/images/edwardScissorhands-cover.jpeg",
     theme: "/KinoGehen/audio/edward-scissorhands.mp3",
     description:
@@ -297,6 +302,7 @@ export const movies = [
     title: "La Vita è Bella",
     year: "1997",
     director: "Roberto Benigni", 
+    directorId: "roberto-benigni",
     cover: "/KinoGehen/images/lifeIsBeautiful-cover.jpg",
     theme: "/KinoGehen/audio/life-is-beautiful.mp3",
     description:
@@ -370,6 +376,7 @@ export const movies = [
     title: "Pulp Fiction",
     year: "1994",
     director: "Quentin Tarantino", 
+    directorId: "quentin-tarantino",
     cover: "/KinoGehen/images/pulpFiction-cover.jpg",
     theme: "/KinoGehen/audio/pulp-fiction.mp3",
     description:
@@ -452,6 +459,7 @@ export const movies = [
     title: "The Deer Hunter",
     year: "1978",
     director: "Michael Cimino", 
+    directorId: "michael-cimino",
     cover: "/KinoGehen/images/theDeerHunter-cover.jpg",
     theme: "/KinoGehen/audio/cavatina.mp3",
     description:
@@ -506,6 +514,7 @@ export const movies = [
     title: "Reservoir Dogs",
     year: "1992",
     director: "Quentin Tarantino", 
+    directorId: "quentin-tarantino",
     cover: "/KinoGehen/images/reservoirDogs-cover.jpg",
     theme: "/KinoGehen/audio/reservoir-dogs.mp3",
     description:
@@ -561,19 +570,15 @@ export const movies = [
     title: "The Tenant",
     year: "1976",
     director: "Roman Polanski", 
+    directorId: "roman-polanski",
+    directorImg: "/KinoGehen/images/romanPolanski-cover.jpg",
     cover: "/KinoGehen/images/theTenant-cover.jpg",
     theme: "/KinoGehen/audio/life-is-beautiful.mp3",
     description:
       "A Jewish Italian waiter uses his imagination to protect his son from the horrors of a concentration camp. ",
 
     cast: [
-      "Harvey Keitel",
-      "Tim Roth", 
-      "Steve Buscemi", 
-      "Chris Penn", 
-      "Michael Madsen", 
-      "Lawrence Tierney", 
-      "Quentin Tarantino"
+      "Roman Polanski",
     ],
 
     scenes: [

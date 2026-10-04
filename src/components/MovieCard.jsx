@@ -1,14 +1,22 @@
-// src/components/MovieCard.jsx
-
 import { useState } from "react";
 import { Link } from "react-router-dom";
 
-import MovieCover from "./MovieCover";
-
+//COMPONENTS + css
+import CardCover from "./CardCover";
 import "./movieCard.css";
 
-function MovieCard({ movie, type }) {
+//DATA
+import { getRelatedItems, getNameById, getYearById } from "../data/catalogueUtils";
+
+function MovieCard({ data, type }) {
   const [isFlipped, setIsFlipped] = useState(false);
+
+  const isMovie = type === "movie";
+  const isDirector = type === "director";
+
+  const related = getRelatedItems(data);
+
+  const destination = `/${type === "movie" ? "movies" : type === "director" ? "directors" : "actors"}/${data.id}`;
 
   const flipCard = () => {
     setIsFlipped((prev) => !prev);
@@ -26,20 +34,20 @@ function MovieCard({ movie, type }) {
 
         <div className="movie-card-front">
 
-          <MovieCover movie={movie} />
+          <CardCover data={data} />
 
           <div className="movie-card-front-info">
-            <h2>{movie.title}</h2>
+            <h2>{data.title}</h2>
 
             <span>
-              {movie.year}
+              {data.year}
             </span>
           </div>
 
           <button
             className="movie-card-flip-area"
             onClick={flipCard}
-            aria-label={`Show information about ${movie.title}`}
+            aria-label={`Show information about ${data.title}`}
           >
           </button>
 
@@ -55,49 +63,41 @@ function MovieCard({ movie, type }) {
                     rgba(240, 239, 239, 0.9),
                     rgba(239, 238, 237, 0.87),
                     rgba(236, 234, 234, 0.88)),
-                    url(${movie.cover})`,
+                    url(${data.cover})`,
                     backgroundSize: `cover`,
                     backgroundPosition: `center`}}
         >
 
           <span className="movie-card-year">
-            {movie.year}
+            {data.year}
           </span>
-          <h2>{movie.title}</h2>
+          <h2>{data.title}</h2>
           <p className="movie-card-director">
-            Directed by {movie.director}
+            {(type === 'movie') ? "Directed by " : "Origin: "} 
+            {getNameById(data.director)}
           </p>
 
           <p className="movie-card-description">
-            {movie.description}
+            {data.description}
           </p>
 
           <div className="movie-card-cast">
-            <h3>{(type === 'actor') ? "- Movies -" : "- Cast -"}</h3>
+            <h3>{(type === 'movie') ? "- Cast -" : "- Movies -"}</h3>
             <ul>
-              {movie.cast.slice(0, 14).map((actor) => (
-                <li key={actor}>
-                  {actor}
+              {data.cast.slice(0, 14).map((actorMovie) => (
+                <li key={actorMovie}>
+                  {getNameById(actorMovie)}
+                  {(type === 'movie') ? "" : ` (${getYearById(actorMovie)})`}
                 </li>
               ))}
             </ul>
 
           </div>
 
+          {/* Go to movie/actor/director */}      
           <div className="movie-card-actions">
-
-            {/* Flip */}
-            {/*     OLD
-            <button
-              className="movie-card-button"
-              onClick={flipCard}
-            >
-              Cover
-            </button>*/}
-
-            {/* Go to movie/actor */}
             <Link
-              to={`/movies/${movie.id}`}
+              to={`/movies/${data.id}`}
               className="movie-card-button" 
             >
               Explore {(type === 'actor') ? "actor" : "film!"}

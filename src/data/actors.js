@@ -114,9 +114,10 @@ export const actors = [
     description:
       "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
     cast: [
-	  "Trees Lounge (1996)",
-	  "Annie Hall (1977)",
-	  "The Pacifier (2005)",
+	  "Reservoir Dogs (1992)",
+    "Pulp Fiction (1994)",
+    "Trees Lounge (1996)",
+	  "Con-Air (1997)",
     ],
   },
   {
@@ -128,13 +129,13 @@ export const actors = [
     description:
       "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
     cast: [
-	  "Eternal sunshine of the spotless mind (2004)",
-	  "The Virgin Suicides (1999)",
 	  "Jumanji (1995)",
-	  "All Good Things (2010)",
+	  "The Virgin Suicides (1999)",
+	  "Eternal sunshine of the spotless mind (2004)",
 	  "Spiderman (2002)",
 	  "Spiderman 2 (2004)",
 	  "Spiderman 3 (2007)",
+	  "All Good Things (2010)",
     ],
   },
 ]

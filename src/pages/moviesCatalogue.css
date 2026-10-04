@@ -2,7 +2,6 @@
 
 .movies-page {
   min-height: 100vh;
-
   padding: 3.5rem 5vw 8rem;
 
   background: #181716;
@@ -12,9 +11,7 @@
 
 .movies-page-header {
   max-width: 900px;
-
   margin: 0 auto 4rem;
-
   text-align: center;
 }
 
@@ -47,14 +44,10 @@
 
 .movies-grid {
   max-width: 1440px;
-
   margin: 0 auto;
-
   display: grid;
-
   grid-template-columns:
     repeat(auto-fill, minmax(320px, 1fr));
-
   gap: 2rem;
 }
 

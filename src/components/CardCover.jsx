@@ -1,7 +1,7 @@
 import { useRef, useState } from "react";
-import "./movieCover.css";
+import "./cardCover.css";
 
-function MovieCover({ movie }) {
+function CardCover({ data }) {
   const audioRef = useRef(null);
   const [isPlaying, setIsPlaying] = useState(false);
 
@@ -25,15 +25,15 @@ function MovieCover({ movie }) {
     <div className="movie-cover">
 
       <img
-        src={movie.cover}
-        alt={`${movie.title} cover`}
+        src={data.cover}
+        alt={`${data.title} cover`}
       />
 
-      {movie.theme && (
+      {data.theme && (
         <>
           <audio
             ref={audioRef}
-            src={movie.theme}
+            src={data.theme}
             onEnded={handleEnded}
           />
 
@@ -44,17 +44,16 @@ function MovieCover({ movie }) {
             onClick={toggleAudio}
             aria-label={
               isPlaying
-                ? `Pause ${movie.title} theme`
-                : `Play ${movie.title} theme`
+                ? `Pause ${data.title} theme`
+                : `Play ${data.title} theme`
             }
           >
             {isPlaying ? "◼" : "♪"}
           </button>
         </>
       )}
-
     </div>
   );
 }
 
-export default MovieCover;
+export default CardCover;
