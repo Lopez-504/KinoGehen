@@ -183,6 +183,27 @@ export const catalogueData = [
       "A Jewish Italian waiter uses his imagination to protect his son from the horrors of a concentration camp. ",
   },
   {
+    id: "the-usual-suspects",
+    type: "movie",
+
+    title: "The Usual Suspects",
+    year: "1995",
+
+    cover: "/KinoGehen/images/theUsualSuspects-cover.avif",
+    theme: "/KinoGehen/audio/the-usual-suspects.mp3",
+
+    cast: [
+      "Kevin Spacey",
+      "Gabriel Byrne",
+      "Chazz Palminteri",
+      "Stephen Baldwin",
+    ],
+    
+    director: "Bryan Singer",
+    description:
+      "",
+  },
+  {
     id: "the-tenant",
     type: "movie",
 
@@ -305,6 +326,24 @@ export const catalogueData = [
       "A Jewish Italian waiter uses his imagination to protect his son from the horrors of a concentration camp. ", 
   },
   {
+    id: "the-gree-mile",
+    type: "movie",
+
+    title: "The Green Mile",
+    year: "1999",
+
+    cover: "/KinoGehen/images/theGreenMile-cover.jpg",
+    theme: "/KinoGehen/audio/the-green-mile.mp3",
+
+    cast: [
+      "tom-hanks"
+    ],
+
+    director: "Frank Darabont",   //replace with id
+    description:
+      "", 
+  },
+  {
     id: "birdy",
     type: "movie",
 
@@ -361,6 +400,107 @@ export const catalogueData = [
     director: "robert-zemeckis",
     description:
       "A Jewish Italian waiter uses his imagination to protect his son from the horrors of a concentration camp. ",  
+  },
+  {
+    id: "groundhog-day",
+    type: "movie",
+
+    title: "Groundhog Day",
+    year: "1993",
+
+    cover: "/KinoGehen/images/groundhogDay-cover.webp",
+    theme: "/KinoGehen/audio/groundhog-day.mp3",
+
+    cast: [
+      "bill-murray",
+      "andie-macDowell",
+      "chris-elliott", 
+      "stephen-tobolowsky", 
+      "brian-doyle-murray",
+      "marita-geraghty"
+    ],
+
+    director: "harold-remis",
+    description:
+      "It tells the story of a cynical television weatherman covering the annual Groundhog Day event in Punxsutawney, Pennsylvania, who becomes trapped in a time loop, forcing him to relive February 2 repeatedly.",  
+  },
+  {
+    id: "a-few-good-men",
+    type: "movie",
+
+    title: "A Few Good Men",
+    year: "1992",
+
+    cover: "/KinoGehen/images/aFewGoodMen-cover.jpg",
+    theme: "/KinoGehen/audio/a-few-good-men.mp3",
+
+    cast: [
+      "Tom "                //replace with ids
+    ],
+
+    director: "Rob Reiner",
+    description:
+      "",  
+  },
+  {
+    id: "anything-else",
+    type: "movie",
+
+    title: "Anything Else",
+    year: "2003",
+
+    cover: "/KinoGehen/images/anythingElse-cover.jpg",
+    theme: "/KinoGehen/audio/anything-else.mp3",
+
+    cast: [
+      "Woody Allen"
+    ],
+
+    director: "Woody Allen",
+    description:
+      "",  
+  },
+  {
+    id: "when-harry-met-sally",
+    type: "movie",
+
+    title: "When Harry met Sally",
+    year: "1989",
+
+    cover: "/KinoGehen/images/whenHarryMetSally-cover.jpg",
+    theme: "/KinoGehen/audio/when-harry-met-sally.mp3",
+
+    cast: [
+      "Billy Crystal",          //replace with ids
+      "Meg Ryan",
+      "Bruno Kirby",
+      "Carrie Fisher",
+    ],
+
+    director: "Rob Reiner",
+    description:
+      "",  
+  },
+  {
+    id: "autumn-in-new-york",
+    type: "movie",
+
+    title: "Autumn in New York",
+    year: "2000",
+
+    cover: "/KinoGehen/images/autumnInNewYork-cover.jpg",
+    theme: "/KinoGehen/audio/autumn-in-new-york.mp3",
+
+    cast: [
+      "Richard Gere",          //replace with ids
+      "Winona Ryder",
+      "Anthony LaPlagia",
+      "Vera Farmiga",
+    ],
+
+    director: "Joan Chen",
+    description:
+      "",  
   },
 
 
@@ -475,7 +615,7 @@ export const catalogueData = [
     year: "1939 - 2016",
 
     cover: "/KinoGehen/images/michaelCimino-cover.jpg",
-    theme: "aa.mp3",
+    theme: "the-deer-hunter.mp3",
     
     cast: [
       "the-deer-hunter"
